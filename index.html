@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="./assets/CSS/bootstrap.min.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TP13 - Tech Solutions</title>
+  </head>
+  <body>
+    <header class="navbar navbar-expand-md bg-dark bg-gradient">
+      <nav class="container">
+        <a class="navbar-brand text-white mx-5" href="#">
+          <span class="badge bg-primary">Tech</span>Solutions</a
+        >
+        <ul class="navbar-nav mx-5">
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#">Acceuil</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#">Projets</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#">Contact</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <div>
+      <div
+        class="alert alert-warning alert-dismissible fade show m-0 px-5"
+        role="alert"
+      >
+        <strong>&#127881; Offre speciale!</strong> Profitez de -20% sur tous nos
+        services jusqu'a la fin du mois.
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="alert"
+          aria-label="Close"
+        ></button>
+      </div>
+    </div>
+
+    <section
+      id="carouselExampleInterval"
+      class="carousel slide"
+      data-bs-ride="carousel"
+    >
+      <div class="carousel-indicators py">
+        <button
+          type="button"
+          data-bs-target="#carouselExampleInterval"
+          data-bs-slide-to="0"
+          class="active"
+          aria-current="true"
+          aria-label="Slide 1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleInterval"
+          data-bs-slide-to="1"
+          aria-label="Slide 2"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleInterval"
+          data-bs-slide-to="2"
+          aria-label="Slide 3"
+        ></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item text-bg-primary p-5 active">
+          <div class="row px-5">
+            <div class="col-12 col-md-8 px-5">
+              <h2>Solutions Innovantes</h2>
+              <p>Transformez votre entreprise avec nos solutions innovantes.</p>
+              <a href="#" class="btn btn-light">Découvrir nos services</a>
+            </div>
+            <div class="col-12 col-md-4">
+              <img
+                src="./assets/Images/1.jpg"
+                class="img-thumbnail"
+                alt="..."
+              />
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item text-bg-success p-5">
+          <div class="row px-5">
+            <div class="col-12 col-md-8 px-5">
+              <h2>Expertise confirmee</h2>
+              <p>Plus de 10 ans d'expérience dans le developpement web.</p>
+              <a href="#" class="btn btn-light">Voir nos realisations</a>
+            </div>
+            <div class="col-12 col-md-4">
+              <img
+                src="./assets/Images/2.jpeg"
+                class="img-thumbnail"
+                alt="..."
+              />
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item text-bg-info p-5">
+          <div class="row px-5">
+            <div class="col-12 col-md-8 px-5">
+              <h2>Support 24/7</h2>
+              <p>Une equipe dedies pour vous accompagner a tout moment.</p>
+              <a href="#" class="btn btn-light">Contactez-nous</a>
+            </div>
+            <div class="col-12 col-md-4">
+              <img
+                src="./assets/Images/3.png"
+                class="img-thumbnail"
+                alt="..."
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExampleInterval"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExampleInterval"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </section>
+
+    <section class="container">
+      <h3 class="pt-4 text-center">Nos Services</h3>
+      <p class="text-center pb-4">Des solutions adaptées à vos besoins</p>
+      <div class="row text-start">
+        <div class="col-12 col-md-4">
+          <div class="card" style="width: 18rem">
+            <div class="card-body">
+              <h5 class="card-title">
+                <span class="badge bg-primary">Web</span> Developpement Web
+              </h5>
+              <p class="card-text text-secondary">
+                Site web moderne et responsive avec les dernieres technologies.
+              </p>
+              <div
+                class="progress"
+                role="progressbar"
+                aria-label="Example with label"
+                aria-valuenow="25"
+                aria-valuemin="0"
+                aria-valuemax="100"
+              >
+                <div class="progress-bar" style="width: 95%"></div>
+              </div>
+              <p class="text-secondary pt-3">Expertise 95%</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="card" style="width: 18rem">
+            <div class="card-body">
+              <h5 class="card-title">
+                <span class="badge bg-success">Mobile</span> Application Mobile
+              </h5>
+              <p class="card-text text-secondary">
+                Application iOS et Android performantes et intuitives.
+              </p>
+              <div
+                class="progress"
+                role="progressbar"
+                aria-label="Example with label"
+                aria-valuenow="25"
+                aria-valuemin="0"
+                aria-valuemax="100"
+              >
+                <div class="progress-bar bg-success" style="width: 88%"></div>
+              </div>
+              <p class="text-secondary pt-3">Expertise 88%</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="card" style="width: 18rem">
+            <div class="card-body">
+              <h5 class="card-title">
+                <span class="badge bg-warning">Cloud</span> Solutions Cloud
+              </h5>
+              <p class="card-text text-secondary">
+                Infrastructure cloud sécurisée et scalable.
+              </p>
+              <div
+                class="progress"
+                role="progressbar"
+                aria-label="Example with label"
+                aria-valuenow="25"
+                aria-valuemin="0"
+                aria-valuemax="100"
+              >
+                <div class="progress-bar bg-warning" style="width: 92%"></div>
+              </div>
+              <p class="text-secondary pt-3">Expertise 92%</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <h3 class="pt-4 text-center">Nos Réalisations</h3>
+      <p class="text-center pb-4">
+        Découvrez quelques-uns de nos projets récents
+      </p>
+      <div class="row">
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="card mb-4">
+            <img
+              src="./assets/Images/1.jpg"
+              class="card-img-top"
+              alt="Projet 1"
+            />
+            <div class="card-body">
+              <h6 class="card-title">
+                Boutique en ligne ModeFashion
+                <span class="badge bg-success float-end">E-commerce</span>
+              </h6>
+              <p class="card-text text-secondary">
+                Plateforme e-commerce complete avec systeme de paiement integre,
+                gestion des stocks et interface d'administration.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="card mb-4">
+            <img
+              src="./assets/Images/2.jpeg"
+              class="card-img-top"
+              alt="Projet 2"
+            />
+            <div class="card-body">
+              <h6 class="card-title">
+                Application FitTracker
+                <span class="badge bg-warning float-end">Mobile</span>
+              </h6>
+              <p class="card-text text-secondary">
+                Application Mobile de suivi de Fitness avec GPS, statistiques
+                détaillées et defis communautaire.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="card mb-4">
+            <img
+              src="./assets/Images/3.png"
+              class="card-img-top"
+              alt="Projet 3"
+            />
+            <div class="card-body">
+              <h6 class="card-title">
+                Systeme CRM TechCorp
+                <span class="badge bg-primary float-end">Web App</span>
+              </h6>
+              <p class="card-text text-secondary">
+                Solution CRM sur mesure pour la gestion de la relation client,
+                intégrant des outils d'analyse et de reporting avancés.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="card mb-4">
+            <img
+              src="./assets/Images/4.jpg"
+              class="card-img-top"
+              alt="Projet 4"
+            />
+            <div class="card-body">
+              <h6 class="card-title">
+                Plateforme MediCare
+                <span class="badge bg-info float-end">Healthcare</span>
+              </h6>
+              <p class="card-text text-secondary">
+                Systeme de gestion hospitalière avec prise de rendez-vous en
+                ligne, dossiers patients et facturation.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="card mb-4">
+            <img
+              src="./assets/Images/5.png"
+              class="card-img-top"
+              alt="Projet 5"
+            />
+            <div class="card-body">
+              <h5 class="card-title">
+                Plateforme EduLearn
+                <span class="badge bg-success float-end">Education</span>
+              </h5>
+              <p class="card-text text-secondary">
+                Plateforme d'apprentissage en ligne avec cours interactifs et
+                suivi des progrès.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="card mb-4">
+            <img
+              src="./assets/Images/6.png"
+              class="card-img-top"
+              alt="Projet 6"
+            />
+            <div class="card-body">
+              <h6 class="card-title">
+                Systeme RestaurantPro
+                <span class="badge bg-danger float-end">Restaurant</span>
+              </h6>
+              <p class="card-text text-secondary">
+                Solution de gestion pour restaurants, incluant la prise de
+                commandes, la gestion des tables et le suivi des ventes.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container p-5">
+      <h3 class="pt-4 text-center">Questions Fréquentes</h3>
+      <div class="accordion p-2" id="accordionExample">
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseOne"
+              aria-expanded="true"
+              aria-controls="collapseOne"
+            >
+              Quels sont vos délais de livraison?
+            </button>
+          </h2>
+          <div
+            id="collapseOne"
+            class="accordion-collapse collapse show"
+            data-bs-parent="#accordionExample"
+          >
+            <div class="accordion-body">
+              Nos délais varient selon la complexité du projet, mais en général,
+              nous visons à livrer dans un délai de 6 à 8 semaines.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseTwo"
+              aria-expanded="false"
+              aria-controls="collapseTwo"
+            >
+              Proposez-vous une maintenance?
+            </button>
+          </h2>
+          <div
+            id="collapseTwo"
+            class="accordion-collapse collapse"
+            data-bs-parent="#accordionExample"
+          >
+            <div class="accordion-body">
+              <strong>This is the second item’s accordion body.</strong> It is
+              hidden by default, until the collapse plugin adds the appropriate
+              classes that we use to style each element. These classes control
+              the overall appearance, as well as the showing and hiding via CSS
+              transitions. You can modify any of this with custom CSS or
+              overriding our default variables. It’s also worth noting that just
+              about any HTML can go within the <code>.accordion-body</code>,
+              though the transition does limit overflow.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseThree"
+              aria-expanded="false"
+              aria-controls="collapseThree"
+            >
+              Comment se deroule un projet ?
+            </button>
+          </h2>
+          <div
+            id="collapseThree"
+            class="accordion-collapse collapse"
+            data-bs-parent="#accordionExample"
+          >
+            <div class="accordion-body">
+              <strong>This is the third item’s accordion body.</strong> It is
+              hidden by default, until the collapse plugin adds the appropriate
+              classes that we use to style each element. These classes control
+              the overall appearance, as well as the showing and hiding via CSS
+              transitions. You can modify any of this with custom CSS or
+              overriding our default variables. It’s also worth noting that just
+              about any HTML can go within the <code>.accordion-body</code>,
+              though the transition does limit overflow.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="container-fluid bg-dark pt-4 ps-5">
+      <div class="row text-center px-5">
+        <div class="col-12 col-md-2 mx-3 px-5">
+          <span class="badge bg-primary m-5 mb-0">
+            <h2>150+</h2>
+          </span>
+          <p class="text-white mx-5">Projets Réalisés</p>
+        </div>
+        <div class="col-12 col-md-2 mx-3 px-5">
+          <span class="badge bg-success m-5 mb-0">
+            <h2>98%</h2>
+          </span>
+          <p class="text-white mx-5">Clients Satisfaits</p>
+        </div>
+        <div class="col-12 col-md-2 mx-3 px-5">
+          <span class="badge bg-warning m-5 mb-0">
+            <h2>24/7</h2>
+          </span>
+          <p class="text-white mx-5">Support Technique</p>
+        </div>
+        <div class="col-12 col-md-2 mx-3 px-5">
+          <span class="badge bg-info m-5 mb-0">
+            <h2>10+</h2>
+          </span>
+          <p class="text-white mx-5">Années d'Expérience</p>
+        </div>
+      </div>
+      <div class="row">
+        <h6 class="text-white">TechPro Solution</h6>
+        <div class="px-2">
+          <div class="p-2 float-end">
+            <a href="#" class="btn btn-dark border">Mentions Légales</a>
+            <a href="#" class="btn btn-dark border"
+              >Politique de Confidentialité</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="./assets/JS/bootstrap.min.js"></script>
+  </body>
+</html>
